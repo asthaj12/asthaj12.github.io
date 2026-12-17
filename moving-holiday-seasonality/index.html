@@ -467,7 +467,6 @@ footer a:hover { color: var(--ind-l); }
     <span class="role-pill" style="background:#eef2ff;color:#4f46e5;">Walmart US</span>
     <span class="role-pill" style="background:#f0fdf4;color:#166534;">Food &amp; Grocery</span>
     <span class="role-pill" style="background:#fff7ed;color:#9a3412;">Lent &amp; Easter</span>
-    <span class="role-pill" style="background:#f0f9ff;color:#0369a1;">Q4 holiday peak</span>
   </div>
 
   <div class="hero-actions">
@@ -487,8 +486,8 @@ footer a:hover { color: var(--ind-l); }
       <div class="kpi-lbl">Phantom post-Easter stock avoided</div>
     </li>
     <li class="kpi">
-      <div class="kpi-val">~$339M</div>
-      <div class="kpi-lbl">Unneeded Q4 buys avoided</div>
+      <div class="kpi-val">~$120M</div>
+      <div class="kpi-lbl">Real seasonal lift kept</div>
     </li>
   </ul>
   <p class="data-note">Figures rounded; data illustrative.</p>
@@ -498,8 +497,8 @@ footer a:hover { color: var(--ind-l); }
 <section id="problem" aria-labelledby="problem-title">
   <div class="section-header">
     <div class="section-label">01 · Problem</div>
-    <h2 class="section-title" id="problem-title">Two holiday-timing effects that looked like growth</h2>
-    <p class="section-sub">Both moved with the holiday, not with the season. Calendar-week planning read the move as demand.</p>
+    <h2 class="section-title" id="problem-title">A holiday-timing effect that looked like growth</h2>
+    <p class="section-sub">It moved with the holiday, not with the season. Calendar-week planning read the move as demand.</p>
   </div>
 
   <div class="two-up">
@@ -512,18 +511,6 @@ footer a:hover { color: var(--ind-l); }
         <span class="chip hi">+9% apparent spring lift</span>
         <span class="chip">6 of 9 pts timing</span>
         <span class="chip">Easter shifts up to 5 wks</span>
-      </div>
-    </article>
-
-    <article class="project-card">
-      <div><span class="card-tag tag-am">Problem B · Thanksgiving to Christmas</span></div>
-      <h3 class="card-title">Half of a 6% Q4 beat was pull-forward</h3>
-      <p class="card-desc">Q4 holiday demand beat forecast by 6%. Half of that beat was pull-forward: demand that arrived earlier than the forecast expected. Only the other half was real growth.</p>
-      <p class="card-desc">The reflex, raising every under-forecast item, would treat that timing as growth and overbuy wherever the beat was only early.</p>
-      <div class="chip-row">
-        <span class="chip hi">6% beat vs forecast</span>
-        <span class="chip">3 pts pull-forward</span>
-        <span class="chip">3 pts real growth</span>
       </div>
     </article>
   </div>
@@ -563,32 +550,6 @@ footer a:hover { color: var(--ind-l); }
         <span class="pin">Plan error 6 → 0.4 pts</span>
       </div>
     </article>
-
-    <article class="decide-card">
-      <div><span class="card-tag tag-ind">Decision B · Q4 holiday peak</span></div>
-      <h3 class="card-title">Raise only items with a real days-of-supply gap</h3>
-      <div class="dc-block">
-        <div class="dc-lbl">Diagnose</div>
-        <p>Half of the 6% beat was pull-forward. Raising the forecast by the full beat would add timing and call it growth.</p>
-      </div>
-      <div class="dc-block">
-        <div class="dc-lbl">Decide</div>
-        <div class="opt-stack">
-          <div class="opt no">
-            <span class="opt-mark" aria-hidden="true">✕</span>
-            <span><strong>Rejected:</strong> raise every under-forecast item. Overbuys every item whose beat was only early.</span>
-          </div>
-          <div class="opt yes">
-            <span class="opt-mark" aria-hidden="true">✓</span>
-            <span><strong>Picked:</strong> raise only items with a real days-of-supply gap. The extra buy goes only where stock is actually short.</span>
-          </div>
-        </div>
-      </div>
-      <div class="dc-foot">
-        <span>Astha recommended; senior leadership approved</span>
-        <span class="pin">~$339M unneeded buys avoided</span>
-      </div>
-    </article>
   </div>
 </section>
 
@@ -625,7 +586,6 @@ footer a:hover { color: var(--ind-l); }
 
   <div class="formula" style="margin-top:14px;" aria-label="Decomposition of the two signals">
     <div><span class="f-lbl">Lent &amp; Easter</span>+9 pts observed <span class="f-eq">=</span> 6 pts timing <span class="f-eq">+</span> 3 pts structural growth</div>
-    <div><span class="f-lbl">Q4 holiday peak</span>+6% beat <span class="f-eq">=</span> 3 pts pull-forward <span class="f-eq">+</span> 3 pts structural growth</div>
   </div>
 
   <h3 class="sub-head">Chart 1 · Same two years, two alignments</h3>
@@ -686,60 +646,6 @@ footer a:hover { color: var(--ind-l); }
     </div>
     <figcaption>Synthetic, illustrative demand index. Left: the same weeks indexed on the calendar, where the holiday bump lands in different weeks. Right: the same weeks re-indexed to weeks relative to Easter, where the bumps overlap. The small gap left between the lines on the right is the run-rate difference, which is the part that carries forward.</figcaption>
   </figure>
-
-  <h3 class="sub-head">Chart 2 · Decomposing the Q4 beat, and the raise rule</h3>
-  <figure class="figure" aria-labelledby="fig2-title">
-    <div class="figure-hd">
-      <div class="figure-title" id="fig2-title">A 6% beat splits into timing and growth; only real gaps get raised</div>
-      <span class="card-tag tag-ind">Illustrative</span>
-    </div>
-    <div class="svg-scroll">
-      <svg viewBox="0 0 640 256" role="img" aria-labelledby="fig2-svg-t fig2-svg-d">
-        <title id="fig2-svg-t">Q4 beat decomposition and the raise-only-real-gaps rule</title>
-        <desc id="fig2-svg-d">Top bar: a 6 point beat versus forecast splits into 3 points of pull-forward and 3 points of real growth. Middle bar: raising every under-forecast item adds all 6 points, including the 3 points of timing. Bottom bar: raising only items with a real days-of-supply gap adds the 3 points of real growth, and the 3 points of timing are not bought. Illustrative bar lengths.</desc>
-
-        <!-- Row 1: the beat -->
-        <text class="svg-lbl-b" x="12" y="44">Q4 beat vs forecast</text>
-        <text class="svg-lbl" x="12" y="60">6% total</text>
-        <rect x="200" y="30" width="200" height="34" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
-        <text class="svg-seg" x="300" y="51" text-anchor="middle" fill="#92400e">Pull-forward · 3 pts</text>
-        <rect x="400" y="30" width="200" height="34" rx="4" fill="#6366f1"/>
-        <text class="svg-seg" x="500" y="51" text-anchor="middle" fill="#ffffff">Real growth · 3 pts</text>
-
-        <!-- Row 2: raise every under-forecast item -->
-        <text class="svg-lbl-b" x="12" y="112">Raise every</text>
-        <text class="svg-lbl-b" x="12" y="127">under-forecast item</text>
-        <rect x="200" y="98" width="200" height="34" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
-        <text class="svg-seg" x="300" y="119" text-anchor="middle" fill="#92400e">Overbought timing · 3 pts</text>
-        <rect x="400" y="98" width="200" height="34" rx="4" fill="#6366f1"/>
-        <text class="svg-seg" x="500" y="119" text-anchor="middle" fill="#ffffff">Real growth · 3 pts</text>
-
-        <!-- Row 3: raise only real days-of-supply gaps -->
-        <text class="svg-lbl-b" x="12" y="180">Raise only items with</text>
-        <text class="svg-lbl-b" x="12" y="195">a real days-of-supply gap</text>
-        <rect x="200" y="166" width="200" height="34" rx="4" fill="#6366f1"/>
-        <text class="svg-seg" x="300" y="187" text-anchor="middle" fill="#ffffff">Bought · real growth</text>
-        <rect x="400" y="166" width="200" height="34" rx="4" fill="none" stroke="#e11d48" stroke-width="1.5" stroke-dasharray="5 4"/>
-        <text class="svg-seg" x="500" y="187" text-anchor="middle" fill="#be123c">Not bought · 3 pts</text>
-
-        <!-- Axis -->
-        <line x1="200" y1="218" x2="600" y2="218" stroke="#cbd5e1"/>
-        <line x1="200" y1="218" x2="200" y2="223" stroke="#cbd5e1"/>
-        <line x1="400" y1="218" x2="400" y2="223" stroke="#cbd5e1"/>
-        <line x1="600" y1="218" x2="600" y2="223" stroke="#cbd5e1"/>
-        <text class="svg-tick" x="200" y="236" text-anchor="middle">0</text>
-        <text class="svg-tick" x="400" y="236" text-anchor="middle">3 pts</text>
-        <text class="svg-tick" x="600" y="236" text-anchor="middle">6 pts</text>
-        <text class="svg-ax" x="400" y="252" text-anchor="middle">Points of Q4 forecast beat</text>
-      </svg>
-    </div>
-    <div class="legend">
-      <span class="legend-item"><span class="sw-box" style="background:#fef3c7;border:1px solid #d97706" aria-hidden="true"></span>Pull-forward (timing)</span>
-      <span class="legend-item"><span class="sw-box" style="background:#6366f1" aria-hidden="true"></span>Real growth</span>
-      <span class="legend-item"><span class="sw-box" style="background:#fff;border:1.5px dashed #e11d48" aria-hidden="true"></span>Buy avoided</span>
-    </div>
-    <figcaption>Synthetic, illustrative bar lengths that show the mechanism, not the measured Q4 buy. Raising every under-forecast item adds the full 6 points, timing included. Raising only the items with a real days-of-supply gap adds only the real-growth share.</figcaption>
-  </figure>
 </section>
 
 <!-- ── 04 · Results ─────────────────────────────────────────────── -->
@@ -763,14 +669,6 @@ footer a:hover { color: var(--ind-l); }
       <div class="m-val">~$120M</div>
       <div class="m-lbl">Real seasonal lift kept</div>
     </div>
-    <div class="metric">
-      <div class="m-val">~$339M</div>
-      <div class="m-lbl">Unneeded Q4 buys avoided</div>
-    </div>
-    <div class="metric">
-      <div class="m-val">91.0% → 92.5%</div>
-      <div class="m-lbl">In-stock, Q4 holiday peak</div>
-    </div>
   </div>
 
   <div class="two-up">
@@ -778,12 +676,6 @@ footer a:hover { color: var(--ind-l); }
       <div><span class="card-tag tag-em">Lent &amp; Easter</span></div>
       <h3 class="card-title">Plan error cut from 6 points to 0.4 points</h3>
       <p class="card-desc">Re-indexing to weeks before Easter took the timing out of the spring signal. About $240M of phantom post-Easter stock was avoided, and the roughly $120M of real seasonal lift stayed in the plan.</p>
-    </article>
-
-    <article class="project-card">
-      <div><span class="card-tag tag-em">Q4 holiday peak</span></div>
-      <h3 class="card-title">About $339M of unneeded buys avoided; in-stock up from 91.0% to 92.5%</h3>
-      <p class="card-desc">Only items with a real days-of-supply gap were raised. Stock went up where it was short, and the extra buy did not extend to items whose beat was pull-forward.</p>
     </article>
   </div>
 </section>
